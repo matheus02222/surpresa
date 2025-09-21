@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sua Surpresa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="surpresa active" id="surpresa">
+    <div class="stage">
+      <div class="carousel" id="carousel">
+        <div class="slide" data-audio="audio/Ed Sheeran - Photograph ( Tradução Legendado ) Filme： Como Eu Era Antes De Você.mp3">
+          <div class="photo" style="background-image:url('imagens/nos.jpg')"></div>
+          <div class="caption-slide">Quando eu fui te ver na sua roça. Te amo</div>
+        </div>
+
+        <div class="slide" data-audio="audio/Ed Sheeran - Photograph ( Tradução Legendado ) Filme： Como Eu Era Antes De Você.mp3">
+          <div class="photo" style="background-image:url('imagens/ju.jpg')"></div>
+          <div class="caption-slide">O momento mais especial de nos dois, Quando eu te pedir em namoro</div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="arrow" id="prev">❮</div>
+        <div class="arrow" id="next">❯</div>
+      </div>
+
+      <div class="bottom-bar">
+        <div class="track-info">
+          <div id="trackTitle">Música</div>
+          <div class="note">· toque as setas para trocar de foto</div>
+        </div>
+        <a href="index.html" class="btn secondary">Voltar</a>
+      </div>
+
+      <audio id="audioPlayer" loop></audio>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
